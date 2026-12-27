@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdn.jsdelivr.net; style-src 'self'; img-src 'self' data: blob: https://*.supabase.co; object-src 'none'; connect-src 'self' https://*.supabase.co https://cdn.jsdelivr.net; base-uri 'none'; form-action 'self' https://wa.me https://*.whatsapp.com"><meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f8f9ff">
+<title data-alt="Studio — WHATILEX">Stüdyo — WHATILEX</title>
+<meta name="description" content="WHATILEX, marka tasarımı ve yazılımı aynı projede buluşturan bağımsız bir dijital stüdyo. Bir ürünün ilk çiziminden yayına kadar tasarım ve geliştirmeyi birlikte yürütüyoruz." data-alt="WHATILEX is an independent digital studio bringing brand design and software together. We design and build products from the first sketch through launch.">
+<script src="appearance.js"></script>
+<link rel="icon" href="favicon.png" type="image/png" sizes="96x96">
+<link rel="alternate icon" href="favicon.ico" type="image/x-icon">
+<link rel="preload" href="assets/Inter-700Bold.woff" as="font" type="font/woff" crossorigin>
+
+<link rel="stylesheet" href="style.css">
+
+<script defer src="config.js"></script><script defer src="shared.js"></script><script defer src="app.js"></script>
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" class="defs" aria-hidden="true">
+<defs>
+<symbol id="wa" viewBox="0 0 24 24"><path d="M3.9 17.2a9.7 9.7 0 1 1 3.5 3.3L2 22z"/><path fill="currentColor" stroke="none" d="M8.3 6.8c.25 0 .63-.04.82.43l1.06 2.43c.2.52-.33.95-.88 1.58-.18.19-.18.37-.02.63 1.05 1.82 2.12 2.48 3.76 3.22.26.12.48.08.66-.13l1.04-1.29c.21-.25.41-.27.72-.14.27.11 2.24 1.03 2.42 1.14.28.17.05 1.47-.23 1.93-.46.73-1.87 1.36-2.88 1.15-2.6-.53-4.63-1.8-6.31-3.61-1.7-1.84-3.25-4.69-1.59-6.67.48-.58.8-.67 1.43-.67z"/></symbol>
+<symbol id="ig" viewBox="0 0 24 24"><rect x="2.5" y="2.5" width="19" height="19" rx="5.4"/><circle cx="12" cy="12" r="4.5"/><circle fill="currentColor" stroke="none" cx="17.8" cy="6.3" r="1.25"/></symbol>
+<symbol id="globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.3" ry="9.5"/><path d="M2.5 12h19"/></symbol>
+<symbol id="plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+<symbol id="grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></symbol>
+<symbol id="magnify" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7.5"/><path d="M16 16l5.5 5.5M7.5 10.5h6M10.5 7.5v6"/></symbol>
+<symbol id="chev" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+</defs>
+</svg>
+<a class="skip" href="#content" data-en="Skip to content">İçeriğe geç</a>
+<header class="topbar">
+  <div class="wrap nav-inner">
+    <a href="index.html" class="brand" aria-label="WHATILEX"><i aria-hidden="true"></i>WHATILEX</a>
+    <nav id="nav" aria-label="Menü" data-label="Menu"><a href="hizmetler.html" class=""  data-en="Services">Hizmetler</a><a href="design.html" class=""  data-en="Design">Design</a><a href="projeler.html" class=""  data-en="Work">Projeler</a><a href="wallet.html" class=""  data-en="Labs">Labs</a><a href="hakkimizda.html" class="" aria-current="page" data-en="Studio">Stüdyo</a><a href="iletisim.html" class="mobile-contact"  data-en="Contact">İletişim</a></nav>
+    <div class="nav-actions">
+      <button type="button" class="appearance" aria-label="Koyu tema" data-label="Dark theme" aria-pressed="false"><svg class="icon moon" viewBox="0 0 24 24"><path d="M20.8 14A9.2 9.2 0 0 1 10 3.2 9 9 0 1 0 20.8 14Z"/></svg><svg class="icon sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.1"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
+      <div class="langs" role="group" aria-label="Dil" data-label="Language">
+        
+        <button type="button" lang="tr" data-lang="tr" aria-label="Türkçe" aria-pressed="true">TR</button>
+        <span aria-hidden="true">/</span>
+        <button type="button" lang="en" data-lang="en" aria-label="English" aria-pressed="false">EN</button>
+      </div>
+      <a class="btn dark nav-contact" href="iletisim.html" data-en="Start a project">Teklif al</a>
+      <button type="button" id="menu" aria-label="Menü" data-label="Menu" aria-controls="nav" aria-expanded="false"><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+<main id="content"><section class="split wrap section"><div><h1><span  data-en="The studio">Stüdyo</span><span class="ink">.</span></h1><p  data-en="WHATILEX is an independent digital studio bringing brand design and software together. We design and build products from the first sketch through launch.">WHATILEX, marka tasarımı ve yazılımı aynı projede buluşturan bağımsız bir dijital stüdyo. Bir ürünün ilk çiziminden yayına kadar tasarım ve geliştirmeyi birlikte yürütüyoruz.</p><a href="projeler.html" class="btn primary"  data-en="View our work">Projeleri incele</a></div><div class="poster-studio" aria-hidden="true"><i></i><strong>WHATILEX</strong></div></section><div class="tools">
+    <div class="wrap logos" aria-label="Teknolojiler" data-label="Technologies" role="group">
+      <a href="hakkimizda.html#tech-web"><svg viewBox="-12 -11 24 22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.05"><ellipse rx="11" ry="4.2"/><ellipse rx="11" ry="4.2" transform="rotate(60)"/><ellipse rx="11" ry="4.2" transform="rotate(-60)"/><circle r="1.65" fill="currentColor" stroke="none"/></svg>React</a>
+      <a href="hakkimizda.html#tech-web" class="next" aria-label="Next.js"><svg viewBox="0 0 112 32" class="wide" aria-hidden="true" fill="currentColor"><path d="M1 3h4l22 29h-4L1 3zm0 4 3.7 4.8V28H1zM19 3h3.7v18L19 16.2zM28 3h18v3.4H31.8v7H45v3.3H31.8v7.8H46V28H28zm21 0h4.7L60 12l6.4-9h4.5l-8.5 12 9.4 13h-4.7L60 18l-7.2 10h-4.6l9.4-13L49 3zM72 3h20v3.5h-8.1V28H80V6.5h-8z"/><text x="88" y="28" font-size="13" font-weight="700" letter-spacing="-.4">.js</text></svg></a>
+      <a href="hakkimizda.html#tech-server"><svg viewBox="0 0 32 36" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.6" d="M16 2 30 10v16l-14 8-14-8V10z"/><text x="5.2" y="23" font-size="15" fill="currentColor" font-weight="700" letter-spacing="-.6">JS</text></svg>Node.js</a>
+      <a href="hakkimizda.html#tech-mobile"><svg viewBox="0 0 28 34" aria-hidden="true" fill="currentColor"><path d="M17 1h10L7 21 2 16zM17 16h10L15 28l-5-5z"/><path opacity=".67" d="m10 23 5-5 12 15H17z"/></svg>Flutter</a>
+      <a href="hakkimizda.html#tech-server"><svg viewBox="0 0 32 32" aria-hidden="true" fill="currentColor"><path d="M15.7 1c-7 0-7 2.95-7 2.95v4H16V9H5.6C.77 9 .5 16 .5 16s-.34 6.6 5.18 6.6h2.18v-3.05c0-4.33 3.94-4.45 3.94-4.45h7.58c4 0 3.86-3.88 3.86-3.88V5c0-4-7.54-4-7.54-4zm-3.8 2.48a1.34 1.34 0 1 1 0 2.68 1.34 1.34 0 1 1 0-2.68" fill-rule="evenodd"/><path transform="rotate(180 16 16)" d="M15.7 1c-7 0-7 2.95-7 2.95v4H16V9H5.6C.77 9 .5 16 .5 16s-.34 6.6 5.18 6.6h2.18v-3.05c0-4.33 3.94-4.45 3.94-4.45h7.58c4 0 3.86-3.88 3.86-3.88V5c0-4-7.54-4-7.54-4zm-3.8 2.48a1.34 1.34 0 1 1 0 2.68 1.34 1.34 0 1 1 0-2.68" fill-rule="evenodd" opacity=".8"/></svg>Python</a>
+      <a href="hakkimizda.html#tech-design"><svg viewBox="0 0 22 32" aria-hidden="true" fill="currentColor"><path d="M10.4 1H6a4.6 4.6 0 1 0 0 9.2h4.4zM11.5 1H16a4.6 4.6 0 1 1 0 9.2h-4.5zM10.4 11.4H6a4.6 4.6 0 1 0 0 9.2h4.4zM10.4 21.8H6a4.6 4.6 0 1 0 4.4 4.6z"/><circle cx="16.1" cy="16" r="4.6"/></svg>Figma</a>
+    </div>
+  </div>
+
+<section id="process" class="wrap section process"><h2  data-en="How we work">Nasıl çalışıyoruz?</h2><div id="steps"><article><svg viewBox="0 0 24 24" aria-hidden="true" class="icon"><circle cx="10.5" cy="10.5" r="7.5"/><path d="m16 16 5.5 5.5"/></svg><h3  data-en="Discovery">Keşif</h3><p  data-en="We agree on your audience, requirements and timeline.">Hedef kitlenizi, ihtiyaçlarınızı ve teslim takvimini birlikte netleştiririz.</p></article><article><svg viewBox="0 0 24 24" aria-hidden="true" class="icon"><path d="m4 20 2-11 8-4 5 5-4 8zM4 20l6-6m3-9 3-3 6 6-3 3"/><circle cx="11.5" cy="12.5" r="2.1"/></svg><h3  data-en="Design">Tasarım</h3><p  data-en="We share an initial design and refine it with your feedback.">İlk taslağı paylaşır, geri bildirimlerinize göre şekillendiririz.</p></article><article><svg viewBox="0 0 24 24" aria-hidden="true" class="icon"><path d="m6.5 6.8-5 5.2 5 5.2m11-10.4 5 5.2-5 5.2M14.7 3 9.3 21"/></svg><h3  data-en="Development">Geliştirme</h3><p  data-en="We build in stages and share a working version at each step.">Ürünü adım adım geliştirir, her aşamada çalışan sürümü gösteririz.</p></article><article><svg viewBox="0 0 24 24" aria-hidden="true" class="icon"><path d="M6 17H4a3 3 0 0 1-2-5.2q1-1.3 3.4-1.4a6.5 6.5 0 0 1 13-.5 3.6 3.6 0 0 1 .3 7.1H18M12 21V11m-4 4 4-4 4 4"/></svg><h3  data-en="Launch and support">Yayın ve destek</h3><p  data-en="We run final checks, launch the product and maintain it.">Son kontrolleri yapar, ürünü yayına alır ve bakımını üstleniriz.</p></article></div></section><section class="wrap section tech" id="tech">
+    <h2 data-en="Technologies">Teknolojiler</h2>
+    <dl>
+      <div id="tech-web"><dt data-en="Web development">Web geliştirme</dt><dd>React, Next.js, TypeScript</dd></div>
+      <div id="tech-mobile"><dt data-en="Mobile apps">Mobil uygulama</dt><dd>Flutter, React Native, Swift, Kotlin</dd></div>
+      <div id="tech-server"><dt data-en="Back end and data">Sunucu ve veri</dt><dd>Node.js, Python, PHP / Laravel, .NET, PostgreSQL, MongoDB</dd></div>
+      <div><dt data-en="Cloud and DevOps">Bulut ve DevOps</dt><dd>Docker, AWS, Azure</dd></div>
+      <div id="tech-design"><dt data-en="Interface design">Arayüz tasarımı</dt><dd>Figma</dd></div>
+    </dl>
+  </section>
+<section class="faq wrap section" id="faq">
+<div><h2><span  data-en="Common questions">Sık sorulan sorular</span><span class="ink">.</span></h2><a href="sss.html" class="btn line compact"  data-en="All questions">Tüm sorular</a></div>
+<div class="questions"><details><summary data-en="How do I get a quote?">Nasıl teklif alabilirim?</summary>
+        <p data-en="Select a service and share your goals, desired features and target date. We’ll use these details to scope the project and discuss the price on WhatsApp.">Hizmet seçip hedefinizi, istediğiniz özellikleri ve varsa teslim tarihinizi yazın. Kapsamı netleştirip fiyatı WhatsApp üzerinden konuşalım.</p></details>
+      <details><summary data-en="Can I update my own content?">Siteye kendim görsel ekleyebilir miyim?</summary>
+        <p data-en="Yes. If you need an admin panel, mention this in your brief. We can connect it to the sections you want to edit, such as a gallery or product catalogue.">Evet. Teklif isterken yönetim paneli istediğinizi belirtin. Galeri ya da ürün kataloğu gibi sık güncellediğiniz bölümleri panele bağlayabiliriz.</p></details>
+      <details><summary data-en="Can you update an existing website?">Mevcut sitemi yenileyebilir misiniz?</summary>
+        <p data-en="Send your website address and tell us what to change or keep. We’ll review your current setup and discuss the changes with you.">Site adresinizi, değiştirmek ve korumak istediğiniz bölümleri paylaşın. Kullandığınız altyapıyı inceleyip değişiklikleri birlikte planlayalım.</p></details>
+      <details><summary data-en="Which design files will I receive?">Tasarımlar hangi dosya türlerinde teslim edilir?</summary>
+        <p data-en="We agree on formats before starting. Common options include SVG for logos, PNG or WebP for digital media, and print-ready PDF for posters.">Teslim biçimini işe başlamadan önce belirliyoruz. Logo için SVG, dijital görseller için PNG veya WebP, afiş için baskıya uygun PDF hazırlayabiliyoruz.</p></details>
+</div></section><section class="start"><div class="wrap"><div><h2><span  data-en="Let’s talk">Projenizi konuşalım</span><span class="ink">.</span></h2><p  data-en="Tell us what you’d like to build. We’ll work out a first step together.">Aklınızdaki işi birkaç cümleyle anlatın. Birlikte ilk adımı belirleyelim.</p></div><a href="iletisim.html" class="btn primary"  data-en="Get a quote">Teklif al</a></div></section></main>
+<div class="map"><div class="wrap columns">
+<div><b  data-en="Studio">Stüdyo</b><a href="index.html" class=""  data-en="Home">Ana sayfa</a><a href="projeler.html" class=""  data-en="Work">Projeler</a><a href="wallet.html" class=""  data-en="Labs">Labs</a><a href="hakkimizda.html" class=""  data-en="Studio">Stüdyo</a><a href="iletisim.html" class=""  data-en="Contact">İletişim</a></div>
+<div><b  data-en="Product and design">Ürün ve tasarım</b><a href="web-tasarim.html" class=""  data-en="Web design">Web tasarım</a><a href="mobil-uygulama.html" class=""  data-en="Mobile apps">Mobil uygulama</a><a href="design.html" class=""  data-en="Design">Design</a><a href="ui-ux.html" class=""  data-en="UI/UX design">UI/UX tasarım</a><a href="e-ticaret.html" class=""  data-en="E-commerce">E-ticaret</a></div>
+<div><b  data-en="Engineering and support">Yazılım ve destek</b><a href="ozel-yazilim.html" class=""  data-en="Custom software">Özel yazılım</a><a href="bulut-devops.html" class=""  data-en="Cloud and DevOps">Bulut ve DevOps</a><a href="yapay-zeka.html" class=""  data-en="AI and automation">Yapay zekâ ve otomasyon</a><a href="api-entegrasyon.html" class=""  data-en="APIs and integrations">API ve entegrasyon</a><a href="siber-guvenlik.html" class=""  data-en="Cybersecurity">Siber güvenlik</a><a href="bakim-destek.html" class=""  data-en="Maintenance and support">Bakım ve destek</a></div>
+<div><b  data-en="Information">Bilgi</b><a href="hizmetler.html" class=""  data-en="All services">Tüm hizmetler</a><a href="hakkimizda.html#process" class=""  data-en="Process">Çalışma süreci</a><a href="hakkimizda.html#tech" class=""  data-en="Technologies">Teknolojiler</a><a href="sss.html" class=""  data-en="FAQ">Sık sorulan sorular</a><a href="gizlilik.html" class=""  data-en="Privacy">Gizlilik</a><a href="https://wa.me/38267928431" class="whatsapp" target="_blank" rel="noreferrer noopener" data-en="WhatsApp">WhatsApp</a></div>
+</div></div><footer class="wrap">
+  <a href="index.html" class="brand" aria-label="WHATILEX"><i aria-hidden="true"></i>WHATILEX</a>
+  <span>© <span id="year">2026</span> WHATILEX. <span data-en="All rights reserved.">Tüm hakları saklıdır.</span></span>
+  
+  <a href="https://www.instagram.com/whatilex/" target="_blank" rel="noopener noreferrer" class="ig"><svg class="icon"><use href="#ig"/></svg>Instagram</a>
+</footer>
+<a class="quick whatsapp" aria-label="WhatsApp" href="https://wa.me/38267928431" target="_blank" rel="noopener noreferrer" hidden><svg class="icon"><use href="#wa"/></svg></a>
+<dialog id="dialog" aria-labelledby="dialog-title">
+  <div class="dialog-body">
+    <button class="x" autofocus aria-label="Kapat" data-label="Close" type="button"><svg class="icon"><use href="#plus"/></svg></button>
+    <div class="media"></div>
+    <div class="detail"><h2 id="dialog-title"></h2><p></p><a href="wallet.html" hidden id="lab-link" data-en="Try the prototype">Demoyu dene</a><a href="iletisim.html" class="btn primary" data-en="Get a quote">Teklif al</a></div>
+  </div>
+</dialog>
+</body>
+</html>
+
